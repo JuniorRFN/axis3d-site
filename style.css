@@ -147,6 +147,42 @@ a {
   font-size: 0.95rem;
 }
 
+/* ===== Contato ===== */
+.contato {
+  background: var(--cor-superficie);
+  text-align: center;
+}
+
+.contato__links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.botao--contorno {
+  background: transparent;
+  color: var(--cor-destaque);
+  border: 2px solid var(--cor-destaque);
+}
+
+.contato__local {
+  margin-top: 2rem;
+  color: var(--cor-texto-suave);
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 600px) {
+  .menu a {
+    margin-left: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    padding: 4rem 0;
+  }
+}
+
 /* ===== Rodapé ===== */
 .rodape {
   padding: 2rem 0;
