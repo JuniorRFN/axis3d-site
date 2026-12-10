@@ -98,6 +98,55 @@ a {
   transform: translateY(-2px);
 }
 
+/* ===== Seções ===== */
+.secao {
+  padding: 5rem 0;
+}
+
+.secao h2 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.secao__sub {
+  text-align: center;
+  color: var(--cor-texto-suave);
+  margin-bottom: 3rem;
+}
+
+/* ===== Produtos ===== */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--cor-superficie);
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid #262a33;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  border-color: var(--cor-destaque);
+  transform: translateY(-4px);
+}
+
+.card__icone {
+  font-size: 2rem;
+}
+
+.card h3 {
+  margin: 0.75rem 0 0.5rem;
+}
+
+.card p {
+  color: var(--cor-texto-suave);
+  font-size: 0.95rem;
+}
+
 /* ===== Rodapé ===== */
 .rodape {
   padding: 2rem 0;
